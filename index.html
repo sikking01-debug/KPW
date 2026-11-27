@@ -148,13 +148,5 @@
   <script src="assets/pms/modules/reports.js"></script>
   <script src="assets/pms/modules/settings.js"></script>
   <script src="assets/pms/app.js"></script>
-  <script>
-    // Offline support + "Install app". Relative path, so it also works when hosted in a sub-folder (GitHub Pages).
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', function () {
-        navigator.serviceWorker.register('sw.js').catch(function (err) { console.warn('SW registration failed', err); });
-      });
-    }
-  </script>
 </body>
 </html>
